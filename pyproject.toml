@@ -1,0 +1,25 @@
+[project]
+name = "so101-tube-rack"
+version = "0.1.0"
+description = "SO-101 と真上のカメラで、皿に寝かせたチューブをつかみ、ラックに立てる"
+requires-python = ">=3.12"
+dependencies = [
+    "mujoco",
+    "numpy",
+    "opencv-python",
+    "scipy",
+    "matplotlib",
+]
+
+[dependency-groups]
+dev = ["ruff", "pytest"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

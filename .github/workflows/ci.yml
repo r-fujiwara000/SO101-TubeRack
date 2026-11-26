@@ -1,0 +1,28 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: uv を入れる
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: 依存を入れる（uv.lock のとおりに）
+        run: uv sync --frozen
+
+      - name: 公式モデルを取得する
+        run: bash scripts/fetch_model.sh
+
+      - name: 静的チェック
+        run: uv run ruff check .
+
+      - name: テスト
+        run: uv run pytest -q

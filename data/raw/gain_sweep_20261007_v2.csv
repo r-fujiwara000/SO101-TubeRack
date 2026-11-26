@@ -1,0 +1,9 @@
+started_at,order,p,split,profile,joints,comp_scale,file,trace,oscillation,temp1,temp2,temp3,temp4,temp5,temp6
+2026-10-07T20:40:18,1,64,3,linear,2 3,0.5,pick_place_p64j23s3_smooth_20261007_directional.csv,stream_p64j23s3_20261007_directional_matched_dt20ms.csv,,28,43,29,28,28,29
+2026-10-07T20:40:42,2,64,3,scurve,2 3,0.5,pick_place_p64j23s3c_smooth_20261007_directional.csv,stream_p64j23s3c_20261007_directional_matched_dt20ms.csv,,28,43,29,28,28,29
+2026-10-07T20:41:09,3,64,3,scurve,2 3,0.5,pick_place_p64j23s3c_smooth_20261007_directional_r2.csv,stream_p64j23s3c_20261007_directional_matched_dt20ms_r2.csv,,28,43,29,28,28,29
+2026-10-07T20:41:37,4,64,3,linear,2 3,0.5,pick_place_p64j23s3_smooth_20261007_directional_r2.csv,stream_p64j23s3_20261007_directional_matched_dt20ms_r2.csv,,28,43,29,28,28,29
+2026-10-07T20:42:01,5,64,3,linear,2 3,0.5,pick_place_p64j23s3_smooth_20261007_directional_r3.csv,stream_p64j23s3_20261007_directional_matched_dt20ms_r3.csv,,28,43,29,28,28,29
+2026-10-07T20:42:25,6,64,3,scurve,2 3,0.5,pick_place_p64j23s3c_smooth_20261007_directional_r3.csv,stream_p64j23s3c_20261007_directional_matched_dt20ms_r3.csv,,28,42,29,28,28,29
+2026-10-07T21:09:58,1,64,3,scurve,2 3,0.5,pick_place_p64j23s3c_smooth_20261007_directional_r4.csv,stream_p64j23s3c_20261007_directional_matched_dt20ms_r4.csv,,29,34,29,28,28,29
+2026-10-07T21:20:36,1,64,3,scurve,2 3,0.5,pick_place_p64j23s3c_smooth_20261007_directional_r5.csv,stream_p64j23s3c_20261007_directional_matched_dt20ms_r5.csv,,28,33,29,28,28,29

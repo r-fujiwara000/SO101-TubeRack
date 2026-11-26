@@ -1,0 +1,2 @@
+measured_at,session,kind,hole,raw1,raw2,raw3,raw4,raw5,raw6,command1,command2,command3,command4,command5,axis_forward,axis_left,hole_forward,hole_left,miss_mm,tip_height,below_plate_mm,offset_forward,offset_left,place_forward,place_left,pitch,roll,photo,rack,shift,offset_shown
+2026-10-31T00:14:54,001448,drop,21,2575,2696,2281,1606,3160,2298,2576,2683,2279,1598,3161,244.0,-231.8,250.5,-244.61,14.4,40.6,14.4,-6.2,11.3,259.20736069868383,-261.0672947052642,90.9,92.8,001455_jog.jpg,rack_20261030_1418.json,20.0,0

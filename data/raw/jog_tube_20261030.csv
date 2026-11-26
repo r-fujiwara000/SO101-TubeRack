@@ -1,0 +1,3 @@
+measured_at,session,kind,hole,raw1,raw2,raw3,raw4,raw5,raw6,command1,command2,command3,command4,command5,axis_forward,axis_left,hole_forward,hole_left,miss_mm,tip_height,below_plate_mm,offset_forward,offset_left,place_forward,place_left,pitch,roll,photo,rack,shift,offset_shown
+2026-10-30T23:09:11,225911,mark,21,2580,2589,2260,1730,3160,2105,2585,2572,2254,1725,3161,241.0,-232.4,250.5,-244.61,15.5,72.2,-17.2,-7.5,12.2,259.20736069868383,-261.0672947052642,90.9,92.8,230913_jog.jpg,rack_20261030_1418.json,20.0,0
+2026-10-30T23:46:22,225911,mark,21,2574,2693,2281,1606,3160,2105,2576,2683,2279,1598,3161,244.6,-231.6,250.5,-244.61,14.3,42.0,13.0,-5.5,12.2,259.20736069868383,-261.0672947052642,90.9,92.8,234622_jog.jpg,rack_20261030_1418.json,20.0,0

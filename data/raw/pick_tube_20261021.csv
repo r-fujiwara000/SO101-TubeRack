@@ -1,0 +1,2 @@
+measured_at,run,phase,look,tubes_found,tube_forward,tube_left,tube_yaw_deg,forward,left,distance,roll,jaw_off_deg,tilt,height,place_forward,place_left,place_roll,place_height,place_yaw_deg,after_forward,after_left,after_yaw_deg,grip_closed,grip_lifted,grip_shown,look_lifted,look_held,probe_dx,probe_dy,plate_height,probe_touches,probe_seconds,probe_residual,rack_moved,speed,seconds,result
+2026-10-21T23:17:15,231640,rack,231647_rack.jpg,1,170.3,90.8,-127.2,135.9,91.8,164.0,-65.9,0.1,0.0,15.6,210.1,-210.0,92.8,87.5,11.0,,,,2130,2130,,,,,,,,,,,3.0,26.9,つかんで持ち上げました

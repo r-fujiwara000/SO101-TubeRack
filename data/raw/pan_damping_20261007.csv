@@ -1,0 +1,7 @@
+started_at,order,pan_d,file,trace,seconds,ripple,period,strength,lag_range,lag_max,oscillation,temp1,temp2,temp3,temp4,temp5,temp6
+2026-10-07T21:39:16,1,32,pick_place_pd32_smooth_20261007_directional.csv,stream_pd32_20261007_directional_matched_dt20ms.csv,2.78,0.466,0.24,0.75,14,19,,28,34,29,28,28,29
+2026-10-07T21:39:42,2,48,pick_place_pd48_smooth_20261007_directional.csv,stream_pd48_20261007_directional_matched_dt20ms.csv,2.78,0.473,0.22,0.84,28,36,,28,33,29,28,28,29
+2026-10-07T21:40:09,3,64,pick_place_pd64_smooth_20261007_directional.csv,stream_pd64_20261007_directional_matched_dt20ms.csv,2.78,0.454,0.22,0.8,14,19,,28,33,29,28,28,29
+2026-10-07T21:40:35,4,64,pick_place_pd64_smooth_20261007_directional_r2.csv,stream_pd64_20261007_directional_matched_dt20ms_r2.csv,2.78,0.432,0.22,0.82,11,19,,28,33,29,28,28,29
+2026-10-07T21:41:01,5,48,pick_place_pd48_smooth_20261007_directional_r2.csv,stream_pd48_20261007_directional_matched_dt20ms_r2.csv,2.78,0.461,0.22,0.83,12,19,,28,33,29,28,28,30
+2026-10-07T21:41:27,6,32,pick_place_pd32_smooth_20261007_directional_r2.csv,stream_pd32_20261007_directional_matched_dt20ms_r2.csv,2.78,0.449,0.24,0.83,11,19,,28,33,29,28,28,29

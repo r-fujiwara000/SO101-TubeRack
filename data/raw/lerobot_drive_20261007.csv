@@ -1,0 +1,9 @@
+started_at,order,drive,pan_p,max_acc,file,trace,seconds,ripple,period,strength,lag_range,lag_max,overshoot,settle,shoulder_stall,stop_error_mm,pan_close,pan_open,oscillation,temp1,temp2,temp3,temp4,temp5,temp6
+2026-10-07T22:19:01,1,now,32,50,pick_place_nowp32_smooth_20261007_directional.csv,stream_nowp32_20261007_directional_matched_dt20ms.csv,2.78,0.459,0.24,0.77,14,19,1,0.18,0.278,0.97,-4,-1,,29,33,29,28,28,30
+2026-10-07T22:19:29,2,lerobot,32,254,pick_place_lerobotp32_smooth_20261007_directional.csv,stream_lerobotp32_20261007_directional_free_dt20ms.csv,2.78,0.459,0.24,0.79,12,17,0,0.06,0.278,0.87,-4,-1,,29,33,29,28,28,29
+2026-10-07T22:19:56,3,lerobot,16,254,pick_place_lerobotp16_smooth_20261007_directional.csv,stream_lerobotp16_20261007_directional_free_dt20ms.csv,2.78,0.25,0.3,0.28,16,25,0,0.24,0.268,0.92,-2,-1,,29,33,29,28,28,29
+2026-10-07T22:20:25,4,now,16,50,pick_place_nowp16_smooth_20261007_directional.csv,stream_nowp16_20261007_directional_matched_dt20ms.csv,2.78,0.277,0.32,0.39,18,27,0,0.1,0.299,0.51,-2,0,,29,33,29,28,28,30
+2026-10-07T22:20:52,5,now,16,50,pick_place_nowp16_smooth_20261007_directional_r2.csv,stream_nowp16_20261007_directional_matched_dt20ms_r2.csv,2.78,0.272,0.32,0.4,18,27,0,0.24,0.268,0.51,-2,0,,29,33,29,28,28,29
+2026-10-07T22:21:20,6,lerobot,16,254,pick_place_lerobotp16_smooth_20261007_directional_r2.csv,stream_lerobotp16_20261007_directional_free_dt20ms_r2.csv,2.78,0.279,0.3,0.35,19,26,0,0.2,0.237,0.82,-4,-1,,29,33,29,28,28,30
+2026-10-07T22:21:47,7,lerobot,32,254,pick_place_lerobotp32_smooth_20261007_directional_r2.csv,stream_lerobotp32_20261007_directional_free_dt20ms_r2.csv,2.78,0.456,0.24,0.79,11,17,0,0.06,0.299,0.82,-2,-2,,29,34,29,28,28,29
+2026-10-07T22:22:16,8,now,32,50,pick_place_nowp32_smooth_20261007_directional_r2.csv,stream_nowp32_20261007_directional_matched_dt20ms_r2.csv,2.78,0.464,0.24,0.76,15,20,1,0.4,0.309,0.87,-4,-1,,29,34,29,28,28,30

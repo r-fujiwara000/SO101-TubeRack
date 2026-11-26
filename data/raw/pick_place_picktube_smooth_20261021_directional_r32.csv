@@ -1,0 +1,13 @@
+measured_at,variant,stream,index,label,joint,wanted,commanded,arrived,tip_error_mm
+2026-10-21,directional,free,387,開く,1,1694,1690,1694,0.18
+2026-10-21,directional,free,387,開く,2,2408,2405,2409,0.18
+2026-10-21,directional,free,387,開く,3,2405,2402,2404,0.18
+2026-10-21,directional,free,387,開く,4,2776,2774,2776,0.18
+2026-10-21,directional,free,387,開く,5,1317,1315,1317,0.18
+2026-10-21,directional,free,387,開く,6,2700,2700,2699,0.18
+2026-10-21,directional,free,534,待機,1,2472,2476,2471,0.39
+2026-10-21,directional,free,534,待機,2,2189,2187,2189,0.39
+2026-10-21,directional,free,534,待機,3,2342,2329,2341,0.39
+2026-10-21,directional,free,534,待機,4,3057,3055,3059,0.39
+2026-10-21,directional,free,534,待機,5,1317,1315,1317,0.39
+2026-10-21,directional,free,534,待機,6,2700,2700,2699,0.39

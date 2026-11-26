@@ -1,0 +1,7 @@
+measured_at,variant,stream,index,label,joint,wanted,commanded,arrived,tip_error_mm
+2026-10-26,directional,free,51,運ぶ,1,2578,2578,2574,2.32
+2026-10-26,directional,free,51,運ぶ,2,2289,2286,2292,2.32
+2026-10-26,directional,free,51,運ぶ,3,2649,2635,2649,2.32
+2026-10-26,directional,free,51,運ぶ,4,1644,1634,1645,2.32
+2026-10-26,directional,free,51,運ぶ,5,3161,3161,3159,2.32
+2026-10-26,directional,free,51,運ぶ,6,2020,2020,2105,2.32

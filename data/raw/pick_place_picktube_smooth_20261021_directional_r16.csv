@@ -1,0 +1,7 @@
+measured_at,variant,stream,index,label,joint,wanted,commanded,arrived,tip_error_mm
+2026-10-21,directional,free,51,見せる16,1,1583,1587,1581,1.18
+2026-10-21,directional,free,51,見せる16,2,2389,2384,2391,1.18
+2026-10-21,directional,free,51,見せる16,3,2291,2275,2290,1.18
+2026-10-21,directional,free,51,見せる16,4,1902,1902,1902,1.18
+2026-10-21,directional,free,51,見せる16,5,3070,3068,3069,1.18
+2026-10-21,directional,free,51,見せる16,6,2020,2020,2127,1.18

@@ -1,0 +1,5 @@
+measured_at,quantity,reading_mm,precision_mm,reference,pos1,pos2,pos3,pos4,pos5,pos6,note
+2026-10-03,jaw_height,70,5,table surface to lowest point of the fixed jaw,2040,2515,1979,3070,2108,3003,ruler held vertical against a box; read by the user
+2026-10-03,jaw_forward,85,5,front face of the base to the point under the fixed jaw,2040,2515,1979,3070,2108,3003,ruler flat on the table; read by the user
+2026-10-03,base_depth,87,5,front face to rear face of the base,,,,,,,model gives 86.8
+2026-10-03,jaw_forward_from_rear,275,5,rear face of the base to the point under the fixed jaw,2040,2515,1979,3070,2108,3003,remeasured with the rear face as reference; read by the user

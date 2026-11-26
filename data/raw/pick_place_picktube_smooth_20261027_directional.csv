@@ -1,0 +1,7 @@
+measured_at,variant,stream,index,label,joint,wanted,commanded,arrived,tip_error_mm
+2026-10-27,directional,free,432,待機,1,2442,2438,2444,0.82
+2026-10-27,directional,free,432,待機,2,2179,2178,2180,0.82
+2026-10-27,directional,free,432,待機,3,2350,2337,2348,0.82
+2026-10-27,directional,free,432,待機,4,3059,3061,3058,0.82
+2026-10-27,directional,free,432,待機,5,3062,3060,3063,0.82
+2026-10-27,directional,free,432,待機,6,2300,2300,2298,0.82
